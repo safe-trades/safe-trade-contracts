@@ -13,16 +13,16 @@ Thank you for your interest in contributing to SafeTrade!
 ## Development Setup
 
 ```bash
-forge build
-forge test
+cargo build
+cargo test
 ```
 
 ## Code Style
 
-- Solidity 0.8.24
-- Follow Foundry conventions
-- Run `forge fmt` before committing
-- Use OpenZeppelin contracts where applicable
+- Rust (edition 2021), `#![no_std]`
+- `soroban-sdk` v27
+- Run `cargo fmt` before committing
+- Follow `rustfmt` and Clippy conventions
 
 ## Commit Convention
 
@@ -37,16 +37,15 @@ We follow [Conventional Commits](https://www.conventionalcommits.org/):
 
 ## Testing
 
-- Unit tests: `forge test`
-- Fuzz tests: `forge test` (include fuzz parameters)
-- Invariant tests: `forge test` (include invariant handlers)
+- Unit tests: `cargo test`
+- Linting: `cargo clippy -- -D warnings`
 - Run the full suite before submitting a PR
 
 ## Pull Request Process
 
 - Link any related issues
 - Include tests for new functionality
-- Ensure all tests pass and gas snapshots are updated
+- Ensure all tests pass and formatting is clean
 - Keep PRs focused on a single concern
 
 ## Security

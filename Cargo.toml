@@ -1,0 +1,15 @@
+[package]
+name = "safetrade-escrow"
+version = "0.1.0"
+edition = "2021"
+description = "Non-custodial escrow for buyer-protected social commerce on Stellar"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+soroban-sdk = "27.0.2"
+
+[dev-dependencies]
+soroban-sdk = { version = "27.0.2", features = ["testutils"] }
